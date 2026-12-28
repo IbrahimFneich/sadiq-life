@@ -1,0 +1,85 @@
+{
+"verse": {
+"verse_key": "13:21",
+"words": [
+{
+"position": 1,
+"char_type_name": "word",
+"text_imlaei_simple": "وَٱلَّذِينَ",
+"text_uthmani": "وَٱلَّذِينَ"
+},
+{
+"position": 2,
+"char_type_name": "word",
+"text_imlaei_simple": "يَصِلُونَ",
+"text_uthmani": "يَصِلُونَ"
+},
+{
+"position": 3,
+"char_type_name": "word",
+"text_imlaei_simple": "مَآ",
+"text_uthmani": "مَآ"
+},
+{
+"position": 4,
+"char_type_name": "word",
+"text_imlaei_simple": "أَمَرَ",
+"text_uthmani": "أَمَرَ"
+},
+{
+"position": 5,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱللَّهُ",
+"text_uthmani": "ٱللَّهُ"
+},
+{
+"position": 6,
+"char_type_name": "word",
+"text_imlaei_simple": "بِهِۦٓ",
+"text_uthmani": "بِهِۦٓ"
+},
+{
+"position": 7,
+"char_type_name": "word",
+"text_imlaei_simple": "أَن",
+"text_uthmani": "أَن"
+},
+{
+"position": 8,
+"char_type_name": "word",
+"text_imlaei_simple": "يُوصَلَ",
+"text_uthmani": "يُوصَلَ"
+},
+{
+"position": 9,
+"char_type_name": "word",
+"text_imlaei_simple": "وَيَخْشَوْنَ",
+"text_uthmani": "وَيَخْشَوْنَ"
+},
+{
+"position": 10,
+"char_type_name": "word",
+"text_imlaei_simple": "رَبَّهُمْ",
+"text_uthmani": "رَبَّهُمْ"
+},
+{
+"position": 11,
+"char_type_name": "word",
+"text_imlaei_simple": "وَيَخَافُونَ",
+"text_uthmani": "وَيَخَافُونَ"
+},
+{
+"position": 12,
+"char_type_name": "word",
+"text_imlaei_simple": "سُوٓءَ",
+"text_uthmani": "سُوٓءَ"
+},
+{
+"position": 13,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱلْحِسَابِ",
+"text_uthmani": "ٱلْحِسَابِ"
+}
+]
+}
+}

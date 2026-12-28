@@ -1,0 +1,25 @@
+/* الجراب: two nights in Medina. The first under a low moon, a lane where the needy sit by the walls; the second in a
+   drizzle, the bread spilled and gathered, then the shelter of Banu Sa'ida and its sleepers. The words keep to a
+   right-hand column over a soft dark scrim; the lane takes the left and centre. On phones the words sit on top over a
+   scrim and the lane keeps the lower half. Every caption from al-Mu'alla's report carries its weak-chain chip.
+   One breakpoint (640px), as in the canvas. */
+.jirab .stage { background: #05070b; }
+.jirab .jb-t { top: 8vh; max-width: min(100%, 32rem); }
+.jirab .jb-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(5, 7, 11, .8), rgba(5, 7, 11, .42) 60%, rgba(5, 7, 11, 0));
+}
+.jirab .kick { color: var(--lamp); }
+.jirab .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.jirab .src.weak { border-style: dashed; color: var(--lamp); border-color: rgba(231, 166, 90, .55); }
+.jb-note { margin: .8rem 0 0; max-width: 32rem; font: .8rem / 1.85 var(--f-ui); color: var(--fg-dim); text-wrap: pretty; }
+@media (max-width: 640px) {
+  .jirab .jb-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .jirab .jb-t::before { inset: -6vh 0 -8vh; background: linear-gradient(to bottom, rgba(5, 7, 11, .9) 62%, rgba(5, 7, 11, 0)); }
+  .jirab .cap { font-size: .95rem; line-height: 1.8; }
+  .jb-note { font-size: .74rem; line-height: 1.75; }
+}
+html:not(.fx-on) .jirab .jb-t::before { display: none; }
+@media (min-width: 641px) { :root:not(.fx-on) .jirab .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }
+/* English: the note's translation at a readable size (the page rule's .62em of a .8rem note is under 8px) */
+html.en .jb-note > .en { font-size: .88em; }
