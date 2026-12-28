@@ -1,0 +1,26 @@
+/* النار على الباب: a lane at night, the house, the bearers with their torches, the fire in the door and the vestibule,
+   then he comes out through it and on along the lane. The words keep to a right-hand column over a soft dark scrim; the
+   house and the lane take the left and centre. On phones the words sit on top over a scrim and the house keeps the lower
+   half. The weak-chain chip and the gloss («من الخبر … ومن الرسم لا من الخبر …») show on every screen size.
+   One breakpoint (640px), as in the canvas. */
+.nar .stage { background: #050608; }
+.nar .nr-t { top: 8vh; max-width: min(100%, 32rem); }
+.nar .nr-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(5, 6, 8, .8), rgba(5, 6, 8, .42) 60%, rgba(5, 6, 8, 0));
+}
+.nar .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.nar .kick { color: var(--lamp); }
+.nar .src.weak { border-style: dashed; color: var(--lamp); border-color: rgba(231, 166, 90, .55); }
+.nr-note, .nr-gloss { margin: .8rem 0 0; max-width: 32rem; font: .8rem / 1.85 var(--f-ui); color: var(--fg); text-wrap: pretty; }
+.nr-note { color: var(--fg-dim); }
+.nr-gloss b { color: var(--gold-hi); font-weight: 500; }
+@media (max-width: 640px) {
+  .nar .nr-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .nar .nr-t::before { inset: -6vh 0 -8vh; background: linear-gradient(to bottom, rgba(5, 6, 8, .9) 62%, rgba(5, 6, 8, 0)); }
+  .nar .cap { font-size: .95rem; line-height: 1.8; }
+  .nr-note, .nr-gloss { font-size: .74rem; line-height: 1.75; }
+}
+html:not(.fx-on) .nar .nr-t::before { display: none; }
+/* English: the note's translation at a readable size (the page rule's .62em of a .8rem note is under 8px) */
+html.en .nr-note > .en, html.en .nr-gloss > .en { font-size: .88em; }

@@ -1,0 +1,103 @@
+{
+"verse": {
+"verse_key": "2:132",
+"words": [
+{
+"position": 1,
+"char_type_name": "word",
+"text_imlaei_simple": "وَوَصَّىٰ",
+"text_uthmani": "وَوَصَّىٰ"
+},
+{
+"position": 2,
+"char_type_name": "word",
+"text_imlaei_simple": "بِهَآ",
+"text_uthmani": "بِهَآ"
+},
+{
+"position": 3,
+"char_type_name": "word",
+"text_imlaei_simple": "إِبْرَٰهِـۧمُ",
+"text_uthmani": "إِبْرَٰهِـۧمُ"
+},
+{
+"position": 4,
+"char_type_name": "word",
+"text_imlaei_simple": "بَنِيهِ",
+"text_uthmani": "بَنِيهِ"
+},
+{
+"position": 5,
+"char_type_name": "word",
+"text_imlaei_simple": "وَيَعْقُوبُ",
+"text_uthmani": "وَيَعْقُوبُ"
+},
+{
+"position": 6,
+"char_type_name": "word",
+"text_imlaei_simple": "يَـٰبَنِىَّ",
+"text_uthmani": "يَـٰبَنِىَّ"
+},
+{
+"position": 7,
+"char_type_name": "word",
+"text_imlaei_simple": "إِنَّ",
+"text_uthmani": "إِنَّ"
+},
+{
+"position": 8,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱللَّهَ",
+"text_uthmani": "ٱللَّهَ"
+},
+{
+"position": 9,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱصْطَفَىٰ",
+"text_uthmani": "ٱصْطَفَىٰ"
+},
+{
+"position": 10,
+"char_type_name": "word",
+"text_imlaei_simple": "لَكُمُ",
+"text_uthmani": "لَكُمُ"
+},
+{
+"position": 11,
+"char_type_name": "word",
+"text_imlaei_simple": "ٱلدِّينَ",
+"text_uthmani": "ٱلدِّينَ"
+},
+{
+"position": 12,
+"char_type_name": "word",
+"text_imlaei_simple": "فَلَا",
+"text_uthmani": "فَلَا"
+},
+{
+"position": 13,
+"char_type_name": "word",
+"text_imlaei_simple": "تَمُوتُنَّ",
+"text_uthmani": "تَمُوتُنَّ"
+},
+{
+"position": 14,
+"char_type_name": "word",
+"text_imlaei_simple": "إِلَّا",
+"text_uthmani": "إِلَّا"
+},
+{
+"position": 15,
+"char_type_name": "word",
+"text_imlaei_simple": "وَأَنتُم",
+"text_uthmani": "وَأَنتُم"
+},
+{
+"position": 16,
+"char_type_name": "word",
+"text_imlaei_simple": "مُّسْلِمُونَ",
+"text_uthmani": "مُّسْلِمُونَ"
+}
+]
+}
+}

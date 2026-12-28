@@ -1,0 +1,24 @@
+/* الكتاب والشمعة: al-Mansur's room at night, the candle before him, his shadow on the wall, the letter thrown to Abu
+   Ayyub, the order written, and on another night the answer with the five names. The words keep to a right-hand column
+   over a soft dark scrim; the room takes the left and centre. On phones the words sit on top over a scrim and the room
+   keeps the lower half. One breakpoint (640px), as in the canvas. */
+.shama .stage { background: #06070b; }
+.shama .sm-t { top: 8vh; max-width: min(100%, 32rem); }
+.shama .sm-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(6, 7, 11, .82), rgba(6, 7, 11, .44) 60%, rgba(6, 7, 11, 0));
+}
+.shama .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.shama .qt { max-width: 18ch; }
+.shama .kick { color: var(--lamp); }
+.shama .src.weak { border-style: dashed; color: var(--lamp); border-color: rgba(231, 166, 90, .55); }
+.sm-gloss { margin: .9rem 0 0; max-width: 32rem; font: .8rem / 1.85 var(--f-ui); color: var(--fg-dim); text-wrap: pretty; }
+@media (max-width: 640px) {
+  .shama .sm-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .shama .sm-t::before { inset: -6vh 0 -8vh; background: linear-gradient(to bottom, rgba(6, 7, 11, .9) 62%, rgba(6, 7, 11, 0)); }
+  .shama .cap { font-size: .95rem; line-height: 1.8; }
+  .sm-gloss { font-size: .72rem; line-height: 1.7; }
+}
+html:not(.fx-on) .shama .sm-t::before { display: none; }
+/* English: the note's translation at a readable size (the page rule's .62em of a .8rem note is under 8px) */
+html.en .sm-gloss > .en { font-size: .88em; }
